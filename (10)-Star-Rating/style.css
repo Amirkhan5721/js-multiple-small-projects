@@ -1,0 +1,22 @@
+.ratings {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 2px solid black;
+    padding: 1rem;
+    width: 100px;
+}
+
+/* Javascript style */
+.empty::before {
+    /* empty star emoji need in content */
+    content: '☆';
+    cursor: pointer;
+    /* font-size: 25px; */
+} 
+/*  ⭐ yellow star for .filled class */
+.filled::before {
+    /* content: '★'; */
+    content: '⭐';
+    cursor: pointer;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rest Operator</title>
+  </head>
+  <body>
+    <script>
+      // Rest operator is used for function with multiple arguments
+      // Rest operator must be last formal parameters example function sum(...args,others var) not accepted
+      // Right way function sum (name,other var, ...anyName) {} are usuable
+
+      // not add multiple value b/c there is two parameters not store more than
+      // function sum (num1, num2) {
+      //     console.log(num1 + num2);
+      // }
+      // sum(10,10,10)
+
+      //second way to store multiple value using function
+      // function sum() {
+      //     let sum = 0;
+      //     for (let i in arguments) {
+      //         sum += arguments[i]
+      //     }
+      //     console.log(sum)
+      // }
+      // sum(20,20,20,20,20);
+      // sum("khan",10,10,10,10); //string add is a number
+
+      // function squres() {
+      //     let sqr = 0;
+      //     for (let i in arguments) {
+      //         sqr += arguments[i] * arguments[i];
+      //     }
+      //     console.log(sqr);
+      // }
+      // squres(4,4,4,6,8,9);
+
+      //Rest Operator new Features ECMA Script6
+      // function sum(name, ...args) {
+      //     console.log(arguments);
+      //     document.write(`Hello ${name} : `)
+      //     let sum = 0;
+      //     for (let i in args) {
+      //         sum += args[i];
+      //     }
+      //     document.write(sum + "<br>")
+      // }
+      // sum("Abdullah",5,4,8,9,30);
+      // sum("Khan","afridi",20,20,10,55,34,56);
+
+      // 2nd rest operator function example
+      function sum(fName, lName, course, dept, uni, ...argsName) {
+        console.log(argsName);
+
+        let sum = 0;
+        for (let i in argsName) {
+          sum += argsName[i];
+        }
+        console.log(sum);
+        console.log(
+          `Hello ${fName} ${lName} Your are ${course} in ${dept} department  in ${uni} marks ${sum}`
+        );
+      }
+      sum("Amir", "Khan", "web Developer", "CS", "Fata Uni", 80, 90, 70, 57);
+      sum(
+        "Kafeel",
+        "Afridi",
+        "Lacturer",
+        "English",
+        "Cecos Uni",
+        40,
+        50,
+        67,
+        97
+      );
+    </script>
+  </body>
+</html>

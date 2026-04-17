@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Method</title>
+</head>
+<body>
+    <script>
+        // let arr = [2, 3, 4, 5, 6,10];
+        
+        // document.write(arr + " <br>");
+        // let arr2 = arr.map(test);
+        // document.write(arr2)
+
+        // function test(x) {
+        //     return x * 10;
+        // }
+
+        let arrayObj = [
+            {fname : "Ibraheem", lname : "Afridi"},
+            {fname : "Imran", lname : "khan"},
+            {fname : "Hamed", lname : "Afridi",}
+        ]
+        console.log(arrayObj)
+        
+        let arrObj = arrayObj.map(function(x){
+            return x.fname + " " + x.lname + "<br>"
+        })
+        document.write(arrObj)
+    </script>
+</body>
+</html>

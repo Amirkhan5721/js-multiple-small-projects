@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <script>
+        // let obj = {
+        //     firstName : "Amir",
+        //     lastName : "Khan",
+        //     age : 23,
+        //     email : "amirkhanafridi@gmail.com",
+        //     skills : ['html', 'css', 'js'],
+        //     university : {
+        //         'fata' : 'Fata university',
+        //         'cecos' : 'Cecos university',
+        //         'sarhad' : 'Sarhad university ',
+        //     },
+        //     edu : function() {
+        //         return 'bs cs'
+        //     },
+        //     fullName : function() {
+        //         return this.firstName + " " + this.lastName;
+        //     }
+        // }
+        // console.log(obj)
+        // console.log(obj.university);
+        // console.log(obj.university.cecos);
+        // document.write(obj.fullName());
+        // document.write(obj.firstName)
+        // document.write(obj.edu());
+
+        //new way to learn object
+
+        // let person = new Object();
+
+        // person.firstName = "Imran";
+        // person.lastName = "khan";
+        // console.log(person.firstName);
+        // console.log(person['lastName']);
+
+        let students = {
+            name : "amir",
+            age : 20,
+            dept : "BS",
+            semseter : "5th",
+        }
+        for (key in students) {
+            document.write(key + "<br>" )
+        }
+    </script>
+</body>
+</html> b

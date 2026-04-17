@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice-1</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+        }
+        #btn {
+            margin-top: 12px;
+            padding: 2px 12px;
+            text-align: center;
+            background-color: red;
+            color: white;
+            border: none;
+        }
+        #btn:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1>Hello world!</h1>
+    <h1>This is the first heading</h1>
+    <h1>This is the second heading</h1>
+    <h1>This is the third heading</h1> -->
+    
+    <div class="box"></div>
+    <button id="btnOn">ON</button>
+    <button id="btnOff">OFF</button>
+    <script>
+        //4 pillars of DOM
+        // pillars no 1 > Element selecting
+        // let heading = document.querySelector("h1");
+        // console.log(heading);
+
+        //pillars no 2 > HTML changing
+        // let heading = document.querySelector("h1");
+        // heading.innerHTML = "HTML text changing"
+
+
+        //pillars no 3 > CSS changing
+        // let colorChange = document.querySelector("h1");
+        // colorChange.style.color = "red"
+        // colorChange.style.fontSize = "74px"
+        // colorChange.style.backgroundColor = "black"
+
+
+        //pillars no 4 > Event Listeners
+        // let listeners = document.querySelector("h1")
+        // listeners.addEventListener("click", function(){
+        //     console.log("Event Listeners");
+        // })
+
+
+        let bulbBox = document.querySelector(".box")
+        let bulbOnBtn = document.querySelector("#btnOn")
+        // let bulbOffBtn = document.querySelector("#btnOff")
+        let flag = 0;
+
+        bulbOnBtn.addEventListener("click", function(){
+            if(flag == 0) {
+                bulbBox.style.backgroundColor = "yellow"
+                console.log("clicked")
+                flag = 1;
+            }else {
+                bulbBox.style.backgroundColor = "transparent"
+                console.log("flag off")
+                flag = 0;
+            }
+        })
+        // bulbOffBtn.addEventListener("click", function(){
+        //     bulbBox.style.backgroundColor = "gray" 
+        //     bulbBox.style.border = "2px solid gray"
+        // })
+    </script>
+</body>
+</html>

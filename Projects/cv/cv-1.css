@@ -1,0 +1,111 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.left-side {
+    width: 35%;
+    background-color: #2C3E50;
+    color: #fff;
+    padding: 20px;
+}
+
+.right-side {
+    width: 65%;
+    padding: 20px;
+    border-top: 25px solid red;
+    border-bottom: 25px solid red;
+}
+.profile {
+    display: flex;
+    justify-content: center;
+}
+.profile img {
+    width: 50%;
+    border: 5px solid rgba(237, 203, 9, 0.75);
+    border-right: 12px solid rgba(237, 203, 9, 0.75);
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+.left-side .section h2 {
+    padding: 8px 0;
+    background-color: #fff;
+    color: rgba(237, 203, 9, 0.75);
+}
+
+h1 {
+    font-size: 3em;
+    color: #2C3E50;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 10px 0;
+}
+
+p {
+    line-height: 1.5;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left-side,
+    .right-side {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile img {
+        width: 50%;
+        margin: 0 auto;
+        display: block;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for in loop used for objects</title>
+</head>
+<body>
+    <script>
+        let obj = {
+            name : "amir",
+            age : 23,
+            uni : "fata university",
+            dept : "cs",
+            semester : "7th",
+        };
+        console.log(obj);
+
+        for (var key in obj ) {
+            console.log(key + " : " +  obj[key])
+            document.write(key + " : " + obj[key] + " <br>" )
+        }
+    </script>
+</body>
+</html>

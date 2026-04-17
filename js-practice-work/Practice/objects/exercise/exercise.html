@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects Exercise</title>
+</head>
+<body>
+    <script>
+        // let product = {
+        //     size: 35,
+        //     name: 'jeans',
+        //     fit: 'slim fit',
+        //     'delivery-time': 'Same day delivery',
+        //     message: 'good job',
+        //     status: 'complete',
+        // };
+        // let copyProduct = product;
+        // console.log(product)
+        // copyProduct.size = 25;
+        // console.log(product);
+        // copyProduct.fit ='regular-fit';
+        // console.log(product['delivery-time'])
+        // console.log(product);
+        // let {message,status} = product;
+        // console.log(message);
+        // console.log(status);
+
+       
+        let product = {
+            size: 35,
+            name: 'jeans',
+            fit: 'slim fit',
+            'delivery-time': 'Same day delivery',
+            message: 'good job',
+            status: 'complete',
+        };
+
+        function isIdenticalProduct (product1 , product2) {
+            if (typeof product !== 'object' || product2 !== 'object') {
+                console.warn('Parameter passed was not an object')
+                return false;
+            }
+
+            if (product1 == product2) {
+                return true;
+            }
+
+            if (product1.size === product2.size &&
+            product1.name === product2.name &&
+            product1.fit === product2.fit) {
+                return true;
+            } else {
+                return false;
+            }
+            console.log(product)
+        }
+
+        let product2 = {
+            size: 20,
+            name: 't-shirt',
+            fit: 'regular fit',
+            'delivery-time': 'Same day delivery',
+            message: 'good job',
+            status: 'complete',
+        }; 
+
+        let product3 = {
+            size: 20,
+            name: 't-shirt',
+            fit: 'regular fit',
+            'delivery-time': 'Same day delivery',
+            message: 'good job',
+            status: 'complete',
+        };
+        console.log(isIdenticalProduct(product, product2));
+        console.log(isIdenticalProduct(product, product));
+        console.log(isIdenticalProduct(product2, product3));
+        console.log(isIdenticalProduct(product3, product2));
+    </script>
+</body>
+</html>

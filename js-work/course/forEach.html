@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forEach loop</title>
+</head>
+<body>
+    <script>
+        // let student = ['Fata','Sarhad', 'NUML', 'Cecos', 'Iqra'];
+        
+        // student.forEach(arr)
+
+        // function arr (value, index){
+        //     document.write(index + " : " + value + "<br>")
+        // }
+
+        //Objects inside with array
+
+        let uni = [
+            {name : 'fata', dept : 21,},
+            {name : 'UET Pesh', dept : 35,},
+            {name : 'sarhad', dept : 31,},
+        ];
+        console.log(uni)
+
+        for (var i = 0; i < uni.length; i++) {
+            document.write(uni[i].name + " "  + uni[i].dept + "<br>" )
+        }
+
+
+        function usedForLoop() {
+
+            let arr = [[1,2],[3,4],[5,6]];
+
+            for (let i = 0; i < arr.length; i++) {
+                for (let j = 0; j < arr[i].length; j++) {
+                    for (let k = 0; k < arr[i].length; k++) {
+                    }
+                }
+                console.log(arr[i]);
+            }
+        }
+
+        usedForLoop();
+    </script>
+</body>
+</html>

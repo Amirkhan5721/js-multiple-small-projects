@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+      //Property shorthand
+      let sinceYear = 2015;
+      let firstName = 'Amir';
+
+      let product = {
+        firstName,
+        lastName: 'Khan',
+        compaines: "Mango",
+        price: 850,
+        stars: 3.5,
+        sinceYear,
+        "shirt-name": "T-shirt",
+        rating: {
+          noOfViews: 1200,
+          like: 333,
+          share: 1432,
+        },
+
+        //displayPrice() {} ES6 
+        displayPrice: function () {
+          console.log(`Price of the product is ${price},
+                  ${this.compaines}`);
+                  console.log(product);
+        },
+      };
+      console.log(product);
+
+      //Destructuring
+    //    let compaines = product.compaines;
+       let {compaines,price} = product;
+       console.log(compaines,price)
+
+         product.displayPrice();
+
+      //Allowed in breaket notation
+      // let propertyName = 'shirt-name';
+      // console.log(product[propertyName]);
+
+      // Not allowed in dot notation
+      // let propertyName = 'shirt-name';
+      // console.log(product.propertyName);
+
+      //Dot notation
+      //   console.log(product);
+      //   console.log(product.compaines);
+      //   console.log(product.price);
+      //   console.log(product.stars);
+
+      //Breaket Notation
+      //console.log(product["price"]);
+      //console.log(product["shirt-name"]);
+
+      //Change the property inside the objects
+      //  product.compaines = 'Apple';
+      //console.log(product);
+
+      //Delete the property in objects also using dot and breaket notation
+      // delete product.compaines;
+      // console.log(product)
+
+      // delete product['stars'];
+      // console.log(product);
+
+      //Autoboxings the objects
+      //   console.log('amir khan is a developer'.toUpperCase());
+      //   console.log('Amir khan is a developer'.replace('developer','full stack engineer.') )
+
+      //Objects Reference
+
+    //   let a = 5;
+    //   let b = a;
+    //   console.log(`a = ${a}, b = ${b}`);
+
+    //   let x = { num: 10 };
+    //   let y = x;
+    //   console.log(`x = ${x.num}, y = ${y.num}`);
+    //   x.num = 20;
+    //   console.log(`x = ${x.num}, y = ${y.num}`);
+
+    //   let p = { prop: "khan" };
+    //   let q = { prop: "khan" };
+    //   console.log(p == q);
+    </script>
+  </body>
+</html>

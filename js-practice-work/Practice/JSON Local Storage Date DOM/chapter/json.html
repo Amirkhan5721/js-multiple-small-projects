@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Example</title>
+</head>
+<body>
+    <script>
+        let university = {
+            name: 'Fata University',
+            address: 'Darra Adam Khal',
+            fee: 20000,
+            Depertment: {
+                dep1: 'Computer Science',
+                dep2: 'English',
+            },
+            // onOfRooms : function() {}
+        };
+        console.log(typeof university);
+        console.log(university);
+        let str = JSON.stringify(university);
+        console.log(typeof str);
+        console.log(str);
+        
+
+        let newStr = JSON.parse(str);
+        console.log(typeof newStr); 
+        console.log(newStr);
+
+
+        localStorage.setItem(
+        "user",
+        JSON.stringify({
+            name: "Amir Khan",
+            age: 23,
+        }),
+        // console.log("user"),
+        );
+        const user = JSON.parse(
+            localStorage.getItem("user")
+        );
+        // console.log("user")
+        localStorage.clear();
+
+    </script>
+</body>
+</html>

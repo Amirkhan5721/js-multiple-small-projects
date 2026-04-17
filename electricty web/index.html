@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electricty Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <!--Navbar Logo-->
+        <div class="logo">
+          <img src="./images/logo.png" />
+          <h2>Electrochip</h2>
+        </div>
+        <!--Navbar Links-->
+        <nav class="navbar-link">
+          <ul>
+            <li><a class="active" href="">HOME</a></li>
+            <li><a href="#services">SERVICE</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#blog">BLOG</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!--Home Contant-->
+      <div class="home">
+        <div class="home-text">
+          <h1>
+            Electrical <br />
+            Service <br />
+            Providers
+          </h1>
+          <p>
+            It is a long established fact that a reader will be distracted by
+            the readable <br />
+            content of a page when looking at its layout. The point of using
+            Lorem
+          </p>
+          <button id="home-btn">Contact US</button>
+        </div>
+        <div class="home-img">
+          <img src="./images/slider-img.jpg" />
+          <!-- <img src="./images/next.png" id="home-img-icon"> -->
+        </div>
+      </div>
+    </div>
+
+    <!--Services Section-->
+    <section class="services-section">
+      <div class="services-logo">
+        <h2 id="services">Our Services</h2>
+        <img src="./images/plug.png" />
+      </div>
+
+      <div class="services-img-1">
+        <div class="services-box">
+          <img src="./images/s1.png" alt="" />
+          <h2>Equipment installation</h2>
+          <p>
+            There are many variations of passages of <br />
+            Lorem Ipsum available,
+          </p>
+        </div>
+        <div class="services-box" id="service-box-2">
+          <img src="./images/s2.png" alt="" />
+          <h2>Windmill Energy</h2>
+          <p>
+            There are many variations of passages of <br />
+            Lorem Ipsum available,
+          </p>
+        </div>
+        <div class="services-box">
+          <img src="./images/s3.png" alt="" />
+          <h2>Equipment Maintenance</h2>
+          <p>
+            There are many variations of passages of <br />
+            Lorem Ipsum available,
+          </p>
+        </div>
+      </div>
+      <div class="services-img-2">
+        <div class="services-box">
+          <img src="./images/s4.png" alt="" />
+          <h2>Offshore Engineering</h2>
+          <p>
+            There are many variations of passages of <br />
+            Lorem Ipsum available,
+          </p>
+        </div>
+        <div class="services-box">
+          <img src="./images/s5.png" alt="" />
+          <h2>Electrical Wiring</h2>
+          <p>
+            There are many variations of passages of <br />
+            Lorem Ipsum available,
+          </p>
+        </div>
+      </div>
+      <div class="section-button">
+        <button id="section-btn">Read More</button>
+      </div>
+    </section>
+
+    <!--About Section-->
+    <section class="about">
+      <div class="about-text">
+        <h2 id="about">About Us</h2>
+        <img src="./images/plug.png" />
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do <br />
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut <br />
+          enim ad minim veniam, quis nostrud exercitation ullamco laboris <br />
+          nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+          <br />
+          reprehenderit in voluptate velit
+        </p>
+        <button id="about-btn">Read More</button>
+      </div>
+      <div class="about-images">
+        <img src="./images/about-img1.jpg" id="about-img-1" />
+        <div class="about-img-2">
+          <img src="./images/about-img2.jpg" id="about-img-2" />
+        </div>
+      </div>
+    </section>
+
+    <!--Blog section-->
+    <div class="blog-section">
+      <div class="blog-logo">
+        <h2 id="blog">Blog</h2>
+        <img src="./images/plug.png" />
+      </div>
+      <!--Images-box-->
+      <div class="blog-img">
+        <div class="blog-box">
+          <img src="./images/blog1.jpg" alt="" />
+          <h2>Blog Title Goes Here</h2>
+          <p>
+            There are many variations of passages of Lorem Ipsum available,
+            but<br />
+            the majority have suffered alteration in some form, by injected
+            humour,<br />
+            or randomised
+          </p>
+        </div>
+        <div class="blog-box">
+          <img src="./images/blog2.jpg" id="blog-img-2" />
+          <h2>Blog Title Goes Herey</h2>
+          <p>
+            There are many variations of passages of Lorem Ipsum available,
+            but<br />
+            the majority have suffered alteration in some form, by injected
+            humour,<br />
+            or randomised
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!--Contact Us Seection-->
+    <div class="contact-section">
+      <!--Contact Form-->
+      <div class="contact-form">
+        <div class="contact-logo">
+          <h2 id="contact">Contact Us</h2>
+          <img src="./images/plug.png" />
+        </div>
+        <form class="form">
+          <input type="text" class="input-field" placeholder="Name" />
+          <input type="email" class="input-field" placeholder="Email" />
+          <input type="number" class="input-field" placeholder="Phone Number" />
+          <textarea
+            id="message"
+            cols="6"
+            rows="6"
+            placeholder="Message"
+          ></textarea>
+          <button id="form-btn">SEND</button>
+        </form>
+      </div>
+      <!--Contact section Map-->
+      <div class="map">
+        <p>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d211749.5315586515!2d71.40065388672231!3d33.977467928611645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b90f0e79cf%3A0xa816b2637558a412!2sPeshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1722618825391!5m2!1sen!2s"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </p>
+      </div>
+    </div>
+
+    <!--Social media links-->
+    <div class="social-media">
+      <div class="call-text-loction">
+        <img src="./images/location-white.png" alt="" />
+        <p>Passages of Lorem Ipsum available</p>
+        <img src="./images/telephone-white.png" alt="" />
+        <p>Call: 03305383731</p>
+        <img src="./images/envelope-white.png" alt="" />
+        <p>demo@gmail.com</p>
+      </div>
+
+      <div class="social-links">
+        <input type="email" id="email" placeholder="Enter Your Email" />
+        <button id="subscribe-btn">SUBSCRIBE</button>
+        <img src="./images/fb.png" alt="" />
+        <img src="./images/twitter.png" alt="" />
+        <img src="./images/linkedin.png" alt="" />
+        <img src="./images/instagram.png" alt="" />
+      </div>
+    </div>
+    <!--Footer-->
+    <footer>
+      &copy 2024 All Rights Reserved By Salyani Mass IT Training Center
+    </footer>
+  </body>
+</html>

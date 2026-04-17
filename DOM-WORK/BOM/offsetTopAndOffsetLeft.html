@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OffsetTop And OffsetLeft</title>
+</head>
+<style>
+    body {
+        margin: 0;
+    }
+    .box{
+        margin-top: 40px;
+        margin-left: 45px;
+        width: 200px;
+        height: 200px;
+        background-color: lightgray;
+    }
+</style>
+<body>
+    <div class="box"></div>
+    <script>
+        box = document.querySelector(".box");
+
+        console.log("Box offsetTop " + box.offsetTop);
+        console.log("box offsetLeft " + box.offsetLeft);
+    </script>
+</body>
+</html>

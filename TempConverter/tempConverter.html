@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="tempConverter.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-box">
+        <h6>Celsius</h6>
+        <input type="number" id="celsius" />
+      </div>
+      <i class="icon">>=></i>
+      <div class="input-box">
+        <h6>Fahrenheit</h6>
+        <input type="number" id="fahrenheit" />
+      </div>
+    </div>
+
+
+    <script>
+        let celsius = document.querySelector('#celsius');
+        let fahrenheit = document.querySelector('#fahrenheit');
+
+        //Focus to the celsius input field when the page loads
+        window.addEventListener("load", () => celsius.focus());
+
+        //Convert celsius to fahrenhiet when celsius value changed
+
+        celsius.addEventListener("input", () => {
+            fahrenheit.value = ((celsius.value * 9) / 5 + 32).toFixed(2);
+
+            //Clear fahrenhiet  input when celsius input is empty
+
+            if (!celsius.value) fahrenheit.value = ""
+        });
+
+        //Convert fahrenhiet to celsius when fehrenhiet value changed
+
+        fahrenheit.addEventListener("input", () => {
+            celsius.value = (((fahrenheit.value -32 ) * 5) / 9).toFixed(2);
+
+             //Clear celsius input when fehrenhiet input is empty
+
+             if(!fahrenheit.value) celsius.value = ""
+        })
+
+
+    </script>
+  </body>
+</html>

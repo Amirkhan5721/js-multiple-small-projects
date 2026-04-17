@@ -1,0 +1,26 @@
+.faq_container {
+    display: flex;
+    font-family: sans-serif;
+    flex-direction: column;
+    width: 600px;
+    height: 65vh;
+    border: 1px solid red;
+    border-radius: 5px;
+    background-color: lightcoral;
+}
+details {
+    cursor: pointer;
+    border: 5px solid greenyellow;
+    border-radius: 7px;
+    padding: .5rem;
+    margin: .5rem 0;
+    font-weight: 500;
+}
+summary {
+    font-weight: 700;
+    cursor: pointer;
+    /* background-color: rgb(165, 170, 165); */
+}
+p {
+    /* background-color: lightgray; */
+}

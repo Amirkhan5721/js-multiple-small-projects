@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>if alternates</title>
+</head>
+<body>
+    <script>
+        // let age = 18;
+        // let result;
+        // if (age > 18 ) {
+        //     result = 'Adult';
+        // } else {
+        //     result = 'Kid'
+        // }
+        // alert(result);
+
+        //Ternary Operator using in if-alternates
+
+        // let age = 31;
+        // let result = age > 18 ? 'Adult' : 'Kid';
+        // alert(result);
+
+        // let amirAge = 24;
+        // let workingOrNot = amirAge > 22 ? 'Yes Amir Working' : 'Amir not working';
+        // alert(workingOrNot);
+
+        //Guard Operators
+        //Guard operator looking left side value either a value is falsy or not
+        // let age = 0;
+        // let finalAge = age || 18;
+        // alert(age);
+        // alert(finalAge);
+
+
+        //Default Operator
+//Default operators just looking a value of null and undefined as falsy.
+        let age;
+        let finalAge = age ?? 18 ;
+        alert(age);
+        alert(finalAge);
+    </script>
+</body>
+</html>

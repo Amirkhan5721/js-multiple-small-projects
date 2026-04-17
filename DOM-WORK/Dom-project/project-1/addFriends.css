@@ -1,0 +1,38 @@
+body {
+    background-color: #dadada;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8% 0;
+    text-align: center;
+}
+#box {
+    width: 250px;
+    height: 340px;
+    background-color: #fff;
+    padding-top: 10px;
+    /* border: 1px solid black; */
+    border-radius: 15px;
+}
+#img {
+    width: 200px;
+    height: 150px;
+    margin: auto;
+    background-color: red;
+    border-radius: 15px;
+}
+h1 {
+    font-size: 20px;
+}
+h5 {
+    font-size: 20px;
+    color: gray;
+}
+button {
+    border: none;
+    padding: 3px 12px;
+    background-color: green;
+    border-radius: 5px;
+    font-size: 20px;
+    color: #fff;
+}

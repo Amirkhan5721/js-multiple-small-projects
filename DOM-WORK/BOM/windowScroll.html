@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>scroll To and scroll By Method</title>
+  </head>
+  <style>
+    button {
+        background-color: red;
+        color: white;
+        position: fixed;
+        padding: 12px 20px;
+        top: 5rem;
+        left: 5rem;
+        border-radius: 12px;
+        border: none;
+    }
+    p {
+        border: 1px solid red;
+        width: 1500px;
+    }
+  </style>
+  <body>
+    <button onclick="scrollWindow()">Scroll Window</button>
+    <div>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae minima,
+      possimus delectus officia cumque vitae magnam iste odio nisi error ut
+      nulla, esse explicabo alias non deserunt recusandae deleniti neque.
+      Consequatur, reprehenderit illum! Officia repellendus iure sapiente alias
+      esse omnis quia minus facere asperiores provident corporis laudantium
+      odio, possimus neque non necessitatibus cum suscipit! Amet soluta fugit
+      illum quos voluptatibus ipsam sit repudiandae aspernatur excepturi
+      facilis. Explicabo corrupti eaque praesentium eius! Aperiam tenetur animi
+      illo alias nisi quibusdam perferendis quos expedita maxime totam error
+      explicabo ea ipsam iure necessitatibus, dolore asperiores recusandae,
+      corporis eligendi. Doloribus praesentium architecto sequi ab maxime
+      inventore minus accusamus laboriosam molestiae quibusdam laudantium
+      voluptatum libero nulla possimus corporis dolor magni, sapiente hic
+      voluptatem non. Doloremque, perspiciatis aliquid. Ratione fugiat
+      aspernatur, optio voluptatem eligendi corporis ad numquam eveniet facilis
+      dolore nesciunt autem tempora rerum facere unde vel dolorem et officia
+      tempore enim! Repellat veniam optio ad non consequatur ut rem dolor. Fugit
+      praesentium ipsa laudantium commodi cumque magni quam eos impedit at
+      dolorem amet suscipit repellat ab eius expedita enim omnis, ipsam
+      reprehenderit cupiditate fugiat esse possimus fuga. Modi sunt quia ab
+      ullam aliquam nisi natus, nostrum esse debitis repellat, voluptatibus
+      repellendus inventore, aspernatur dolore architecto consectetur? Molestiae
+      ad voluptate consequatur minus ducimus quia maiores magni, molestias,
+      ullam tempora natus est cupiditate soluta tenetur. Rem cum eum perferendis
+      dolorum repellat itaque atque hic qui? Numquam, ab atque commodi aut minus
+      repellat earum minima quo. Consequuntur odio aspernatur eveniet est
+      maiores quasi ipsum tempore incidunt. Assumenda suscipit, ut harum dolores
+      laboriosam veniam eos cupiditate iusto odit nostrum deserunt officia
+      voluptas, asperiores aperiam. In consectetur sit architecto rem quia
+      molestias natus soluta! Impedit, nisi vero? Incidunt inventore ducimus
+      maxime quae exercitationem sed eligendi nulla? Tenetur deleniti,
+      molestiae, incidunt expedita enim tempore obcaecati dolorum sapiente aut
+      quo quidem qui velit unde beatae odit cum rem sit saepe tempora cupiditate
+      provident ex. Quis laborum modi ipsam fugiat sint illum, qui autem
+      adipisci quo itaque, at rerum repudiandae similique obcaecati perspiciatis
+      non id aperiam quibusdam doloribus nam! Vel doloribus earum fuga hic
+      accusamus minus ex modi in veniam odit iusto, quo magnam, voluptatum,
+      rerum doloremque quidem perspiciatis? Non unde eos eligendi, eaque
+      blanditiis magni. Soluta vitae expedita necessitatibus, perspiciatis
+      reprehenderit laudantium et asperiores veniam nemo, suscipit esse itaque
+      enim explicabo molestias ut laborum, nobis doloribus quis magnam illo vel
+      excepturi. Error omnis dicta corrupti modi ad fugit delectus officiis
+      magni, repellat quibusdam commodi animi a consequuntur, perspiciatis
+      reprehenderit. Possimus vel sapiente laboriosam reprehenderit cumque
+      deserunt ad. Ducimus quod dolore itaque velit. Quo rem tempore et, omnis
+      magni enim, placeat voluptate sequi at animi laudantium numquam fugiat
+      totam cum eligendi, excepturi eos sapiente commodi assumenda amet sit
+      velit! Assumenda, quia voluptatem aspernatur ullam soluta magni,
+      dignissimos, incidunt cum quae facere eos mollitia commodi vero fuga saepe
+      esse at vel. Illum dolore numquam rerum quae repellendus voluptatibus quia
+      placeat at, consectetur culpa, provident hic. Dignissimos possimus quod,
+      soluta cum beatae architecto voluptatum at delectus exercitationem unde
+      officiis ad consectetur voluptatibus, facere nam. Distinctio, ratione
+      blanditiis quas ea illum neque dolores quae possimus ad. Explicabo
+      corporis alias natus, fugit iste enim nesciunt? Quos amet accusantium ut
+      sit placeat veritatis, ullam blanditiis reiciendis minima odit culpa enim
+      corrupti voluptatem ducimus sequi. Quam dolorem vitae enim eos velit
+      perferendis aspernatur hic odio in pariatur incidunt soluta, autem beatae
+      non cum. Incidunt saepe in, deserunt molestiae unde est molestias eligendi
+      facilis, impedit itaque officia, voluptatibus dolor atque nam animi
+      dolorum consequuntur. Officiis praesentium, repellendus nisi vero quia
+      similique. Assumenda praesentium ab reiciendis quis ipsum alias tenetur
+      eveniet minus. Aliquam, deserunt explicabo illo pariatur cum doloribus.
+      Saepe accusantium reprehenderit, ipsam neque eligendi adipisci molestias,
+      eum, sunt quod sed provident quis nulla voluptates illum harum doloremque.
+      Repellendus obcaecati ratione at voluptates dolores soluta, eius quo. Nam,
+      enim veritatis. Dignissimos neque cumque deserunt ab laborum aliquam eaque
+      incidunt fugiat, corporis excepturi, dolorum provident! Rerum, aperiam
+      commodi eligendi accusantium obcaecati suscipit totam numquam placeat ad
+      id eos, assumenda distinctio ea rem doloremque adipisci, quasi beatae
+      sequi natus. Obcaecati doloremque debitis voluptate animi repellendus modi
+      facere, perspiciatis adipisci nam sapiente, accusantium temporibus facilis
+      vel maxime? Illum reprehenderit vero in minima consequuntur cumque
+      nesciunt quae dicta perspiciatis, similique numquam tenetur asperiores
+      itaque animi illo modi assumenda, ad voluptate harum quam eveniet quo
+      dolore dolorem commodi. Id repudiandae rerum voluptatibus aliquid quis
+      facilis inventore quod rem quasi accusamus necessitatibus, nobis in nisi
+      praesentium quibusdam, repellendus, dolores alias minus voluptatem?
+      Praesentium, doloremque. Cumque voluptatum rem natus. Adipisci, minus
+      explicabo voluptas laboriosam vero voluptates facere dolore vitae, laborum
+      deleniti quaerat molestias atque! Voluptatibus minus consequuntur laborum
+      explicabo corrupti, a ea inventore reprehenderit soluta nesciunt
+      architecto commodi ullam molestiae aut veniam at quia perferendis ipsum ut
+      quo quos reiciendis voluptates! Earum asperiores at soluta pariatur saepe,
+      ab qui aspernatur nam amet. Ut nobis sit ipsam aliquam porro blanditiis
+      aspernatur nam sed, ea ducimus maxime, unde fugit iste, eius
+      exercitationem? Consequuntur, voluptatum. Velit suscipit ut aperiam
+      aliquam porro debitis iure, consequuntur beatae sequi provident vero
+      cumque, cupiditate laboriosam aspernatur fuga hic repellat quisquam
+      corrupti expedita in odit rerum aut illo? Accusamus, quas. Deserunt harum
+      ducimus beatae vero necessitatibus totam velit magnam fugiat asperiores.
+      Explicabo numquam omnis quos dicta hic suscipit consequatur, repellendus
+      vero quae laborum. Laborum eius rem adipisci! Tenetur ut aut ea ducimus
+      iste modi corporis aspernatur ipsum molestiae, veniam laboriosam magnam
+      debitis expedita at et rerum vel soluta similique aliquam necessitatibus
+      eaque laborum. Molestias voluptatem accusamus dolores odit saepe iste
+      dolorem quo nostrum error voluptate, voluptatibus repellendus ut fugiat
+      dolore tempora aliquid libero assumenda voluptates deserunt sed et!
+      Aperiam, adipisci nihil? Assumenda aliquid vero porro accusamus nam soluta
+      itaque vel quo beatae! At amet itaque voluptatem qui, ducimus ipsa
+      quisquam ex ad rerum hic deleniti? Placeat unde exercitationem asperiores,
+      earum temporibus natus consequuntur quisquam neque odio, assumenda optio
+      commodi et similique suscipit ipsum ducimus modi maxime praesentium,
+      corrupti officiis. Perspiciatis adipisci dolores sequi doloribus iste
+      eaque, necessitatibus est esse, voluptas expedita quasi molestiae
+      voluptates earum qui neque amet quaerat. Minus quaerat fuga provident cum,
+      ad molestias amet.
+    </p>
+    </div>
+    <script>
+        function scrollWindow () {
+            //scroll By Method
+            // left to right 0px, top to bottom 20px.
+            //go to top to bottom value will be +ive and bottom to top -ive value
+
+            // window.scrollBy(0,20);
+            // window.scrollBy(0,-20);
+
+            // left to right 20px,top to bottom 0px
+            // go to left to right value is +ive and right to left -ive.
+            // window.scrollBy(20,0);
+            // window.scrollBy(-20, 0);
+
+
+            // scroll to Method
+            window.scrollTo(20,20);
+        }
+    </script>
+  </body>
+</html>

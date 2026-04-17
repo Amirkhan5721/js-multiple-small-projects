@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .quiz-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+  }
+  
+  h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .choices {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .choice {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .choice:hover {
+    background-color: #0056b3;
+  }
+  
+  button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  #next-btn, #play-again-btn {
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  #next-btn:hover, #play-again-btn:hover {
+    background-color: #218838;
+  }
+
+/* Explanation:
+HTML:
+
+The quiz has a title, a question area, four buttons for choices, a feedback section, a score counter, and buttons for "Next Question" and "Play Again."
+CSS:
+
+Simple styling with vibrant colors for buttons and hover effects. The layout is clean and centered on the page.
+JavaScript:
+
+An array of question objects is created. Each question has multiple choices and a correct answer.
+When a user clicks an answer, it checks if it's correct and provides feedback. The score is updated if the answer is correct.
+A "Next Question" button loads the next question. Once all questions are answered, it shows the final score and a "Play Again" button.
+Mouseover events change the button color when hovered.
+Keydown events allow users to press "1", "2", "3", or "4" to select an answer with the keyboard.
+This code provides an interactive and enjoyable quiz experience! */

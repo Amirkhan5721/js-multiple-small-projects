@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cricket</title>
+    <style>
+      body {
+        text-align: center;
+      }
+      button {
+        margin: 15px;
+        padding: 8px 12px;
+        font-weight: 700;
+        font-size: 20px;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+      button:hover {
+        background-color: white;
+        color: black;
+      }
+      #btn-1 {
+        background-color: plum;
+        color: white;
+      }
+
+      #btn-2 {
+        background-color: red;
+        color: white;
+      }
+      #btn-3 {
+        background-color: blue;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Bat Ball and Stump Game</h1>
+
+    <button
+      id="btn-1"
+      onclick=" 
+
+      computerChoice = computerChoiceValue();
+      resultMsg = getResult('Bat', computerChoice);
+      showResult('Bat', computerChoice, resultMsg);
+      "
+    >
+      Bat
+    </button>
+
+    <button
+      id="btn-2"
+      onclick="
+      computerChoice = computerChoiceValue();
+      resultMsg = getResult('Ball', computerChoice);
+      showResult('Ball', computerChoice, resultMsg);"
+    >
+      Ball
+    </button>
+    <button
+      id="btn-3"
+      onclick="
+      computerChoice = computerChoiceValue();
+      resultMsg = getResult('Stump', computerChoice);    
+      showResult('Stump', computerChoice, resultMsg);"
+    >
+      Stump
+    </button>
+
+    <script>
+      let score = {
+        win: 0,
+        lost: 0,
+        tie: 0,
+        displayScore: function() {
+          return `          
+          User Win: ${score.win}
+          User Lost: ${score.lost}
+          User Tie: ${score.tie}`
+        }
+      };
+      let resultMsg;
+      let computerChoice;
+      function computerChoiceValue() {
+        //This will generate the random number between 0 and 3
+        let randomNumber = Math.random() * 3;
+        if (randomNumber > 0 && randomNumber <= 1) {
+          return "Bat";
+        } else if (randomNumber > 1 && randomNumber <= 2) {
+          return "Ball";
+        } else {
+          return "Stump";
+        }
+      }
+
+      function getResult(userMove, computerMove) {
+        if (userMove === "Bat") {
+          if (computerMove === "Ball") {
+            // score.win = score.win + 1;
+            // score.win += 1; Short form
+            score.win++; // Shortest Form
+            return "User won.";
+          } else if (computerMove === "Bat") {
+            score.tie++;
+            return `It's a tie`;
+          } else if (computerMove === "Stump") {
+            score.lost++;
+            return "Computer has won";
+          }
+        } else if (userMove === "Ball") {
+          if (computerMove === "Ball") {
+            score.tie++;
+            return `It's a tie`;
+          } else if (computerMove === "Bat") {
+            score.lost++;
+            return "Computer has won";
+          } else if (computerMove === "Stump") {
+            score.win++;
+            return "User won.";
+          }
+        } else {
+          if (computerMove === "Ball") {
+            score.lost++;
+            return "Computer has won";
+          } else if (computerMove === "Bat") {
+            score.win++;
+            return "User won.";
+          } else if (computerMove === "Stump") {
+            score.tie++;
+            return `It's a tie`;
+          }
+        }
+      }
+
+      function showResult(userMove, computerMove, result) {
+        // console.log(score);
+        alert(
+          `You have chosen ${userMove}
+          Computer choice is ${computerMove} 
+          ${result}
+          ${score.displayScore()}`
+        );
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html id="manu" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Prictice Problem</title>
+    <style>
+      #outer {
+        width: 300px;
+        height: 200px;
+        background-color: red;
+      }
+      #inner {
+        display: flex;
+        justify-content: space-around;
+        text-align: center;
+        border: 30px solid green;
+        /* background-color: blue; */
+      }
+      #inner div {
+        /* width: 50px; */
+        /* height: 50px; */
+        padding: 17px 17px;
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="outer">
+      <h2>Outer</h2>
+      <div id="inner">
+        <div>A</div>
+        <div>B</div>
+        <div id="child-C">C</div>
+        <div>D</div>
+        <div>E</div>
+      </div>
+    </div>
+    
+    
+    <h1>DOM create methods</h1>
+    <script>
+
+        //  parentNode,parentElement
+        //  children,childNodes
+        //  firstChild,lastChild, firstElementChild, lastElementChild
+        //  nextSibling, previousSibling
+        //  nextElementSibling, previousElementSibling
+
+    //   document.getElementById("inner").parentElement.style.backgroundColor =
+    //     "gray";
+    //   var a = document.getElementById("inner").lastElementChild;
+
+    //   console.log(a);
+
+
+    //  DOM create method
+    //  createElement, createNode, createComment 
+
+    var head = document.createElement("h1");
+
+    // var text = document.createTextNode("hello world");
+
+    // var newComment = document.createComment("This is comment")
+    var text = document.createTextNode("Insert adjacent Element");
+
+    head.appendChild(text);
+    // head.appendChild(newComment);
+
+    // document.getElementById("outer").appendChild(head); 
+    
+
+    // var target = document.getElementById("outer");
+    // target.insertBefore(head, target.childNodes[0]);
+    // console.log(head);
+
+    //insertAdjacentElement
+    // var adjacentEle = document.getElementById("outer");
+    // adjacentEle.insertAdjacentElement("beforebegin", head);
+    // var para = document.createElement("p");
+    // var textPara = document.createTextNode("Add the this paragraph.");
+    // para.appendChild(textPara);
+    // console.log(para);
+
+    // var paraTarget = document.getElementById("inner");
+    // paraTarget.insertBefore(para, paraTarget.childNodes[1]);
+
+    //insertAdjacentHTML
+    var target = document.getElementById("outer");
+
+    var newText = "This is insertAdjacentHTML";
+
+    // target.insertAdjacentHTML("beforebegin", newText);
+
+    target.insertAdjacentText("afterend", newText);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vitual Pet Game through Object</title>
+  </head>
+  <body>
+    <h2>Virtual pet game using objects</h2>
+    <script>
+      // Create the pet object
+const pet = {
+    name: "",
+    type: "",
+    age: 0,
+    happiness: 0,
+    hunger: 0,
+
+    // Method to feed the pet
+    feed: function () {
+        if (this.hunger > 20) {
+            this.hunger -= 20;
+        } else {
+            this.hunger = 0;
+        }
+        alert(`${this.name} has been fed! Hunger: ${this.hunger}`);
+    },
+
+    // Method to play with the pet
+    play: function () {
+        if (this.happiness < 80) {
+            this.happiness += 20;
+        } else {
+            this.happiness = 100;
+        }
+        alert(`${this.name} played! Happiness: ${this.happiness}`);
+    },
+
+    // Method to age the pet
+    agePet: function () {
+        this.age += 1;
+        this.happiness = this.happiness > 5 ? this.happiness - 5 : 0;
+        this.hunger += 10;
+        alert(`${this.name} aged! Age: ${this.age}, Happiness: ${this.happiness}, Hunger: ${this.hunger}`);
+    }
+};
+
+// Function to interact with the pet
+function interactWithPet() {
+    let action = prompt("What would you like to do? (feed, play, age)");
+
+    switch (action) {
+        case "feed":
+            pet.feed();
+            break;
+        case "play":
+            pet.play();
+            break;
+        case "age":
+            pet.agePet();
+            break;
+        default:
+            alert("Please choose a valid action.");
+    }
+
+    // Show current state of the pet
+    alert(`Pet's name: ${pet.name}, Age: ${pet.age}, Happiness: ${pet.happiness}, Hunger: ${pet.hunger}`);
+}
+
+// Run the interaction in a loop
+while (true) {
+    interactWithPet();
+    let continueGame = confirm("Do you want to continue interacting with your pet?");
+    if (!continueGame) break;
+}
+
+    </script>
+  </body>
+</html>

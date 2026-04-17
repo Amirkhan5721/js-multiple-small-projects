@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pageYOffset and pageXOffset window</title>
+</head>
+<style>
+    .box {
+        background-color: lightcyan;
+        width: 1000px;
+        height: 800px;
+    }
+</style>
+<body>
+    <div class="box">
+        <h1>pageYOffset and pageXOffset</h1>
+    </div>
+    <script>
+        //pageYOffset and pageXOffset are used for check scroll value
+        // how many pixals are scroll down vertically and horizantally
+        var box = document.querySelector('#box');
+
+        window.addEventListener('scroll',function() {
+            console.clear();
+            console.log("pageYOffset " + window.pageYOffset);
+            console.log("pageXOffset " + window.pageXOffset);
+        })
+    </script>
+</body>
+</html>
